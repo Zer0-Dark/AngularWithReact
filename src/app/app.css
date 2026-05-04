@@ -1,0 +1,29 @@
+.counter-container {
+    text-align: center;
+    margin-top: 50px;
+    font-family: sans-serif;
+}
+
+.btn {
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    background-color: #f8f9fa;
+    transition: 0.2s;
+}
+
+.btn:hover {
+    background-color: #e2e6ea;
+}
+
+.btn-reset {
+    margin-left: 10px;
+    background-color: #ffeeba;
+    border-color: #ffc107;
+}
+
+.btn-reset:hover {
+    background-color: #ffda6a;
+}
